@@ -1,4 +1,4 @@
-## Welcome to the Algorithm-2 wiki!
+## Algorithm 2 Wiki
 
 This contains the necessary documentation associated with Company 4's Algorithm 2; the wiki is inclusive of the following documents:
 * [Algorithm 2 Standards](https://github.com/SENG499-Company-4/Algorithm-2/wiki/Algorithm-2-Standards)
