@@ -1,0 +1,11 @@
+# Outlier Classes
+After producing the linear regression program, testing was conducted on the courses. Ranges were used to determine whether a predicted capacity was reasonable or not. Note, these bounds were pretty broad, and allowed for the varying values common to linear programming. However, two particular courses (and associated semesters) did not behave in accordance with model, and these outlier classes will be discussed in this short document. However, a disclaimer will be provided first.
+
+## Disclaimer
+No modifications were made to accommodate the outlier courses to be discussed. The development team believed it may add additional complexity to the model, or override the model's results for other classes. The development team wanted to stick to the linear regression model, and hard-coding values may result in a path full of edge cases and inaccurate results. The outlier classes will just be documented; after all, the outlier classes are rarely-scheduled elective and would not belong in the common test case.
+
+## ECE 486 Summer
+This course is clearly an outlier: its predicted capacity was `181` and most sessions of ECE 486 have capacities less than `50`. The reason the predicted capacity is so high is that the last session of ECE 486 occurred in `2017`. Moreover, there had been a gradual increase from `2014` to `2017`, and the model would have most likely applied that increase to the `2021` section. It would be difficult to counteract this issue without more data points.
+
+## CSC 425 Fall
+This course is clearly an outlier: its predicted capacity was `110` and most sessions of CSC 425 had capacities less than `50` (except one). This course is interesting because the Spring session behaves sufficiently. In fact, the predicted course capacity for the Spring session was `44`, with most data points have capacities between `30` and `50`. The reason the Fall session is insufficient is due to the introduction of a Fall course session in `2020`. For fall `2020`, CSC 425 had a capacity of `70`, whereas the fall `2018` session had a capacity of `30`. The significant jump in capacities would be reflected in the linear regression model and would result in an inflated predicted capacity.
